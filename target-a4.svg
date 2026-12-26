@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>A4 エアソフトターゲット - 17 cm square trim, 13 cm target</title>
+  <desc>17 cm square cut guide. The circular target is centered with a 2 cm margin to each cut edge. Score rings match the app's 10 through 5 point zones.</desc>
+  <rect width="210" height="297" fill="#fff"/>
+
+  <g>
+    <circle cx="105" cy="148.5" r="65" fill="#dedede"/>
+    <circle cx="105" cy="148.5" r="52" fill="#fff"/>
+    <circle cx="105" cy="148.5" r="36.4" fill="#dedede"/>
+    <circle cx="105" cy="148.5" r="25.35" fill="#fff"/>
+    <circle cx="105" cy="148.5" r="13" fill="#dedede"/>
+    <circle cx="105" cy="148.5" r="6.5" fill="#fff"/>
+  </g>
+
+  <g fill="#777" font-family="Arial, 'Yu Gothic', sans-serif" font-size="3.5" text-anchor="middle">
+    <text x="105" y="150">10</text>
+    <text x="105" y="139">9</text>
+    <text x="105" y="128">8</text>
+    <text x="105" y="117">7</text>
+    <text x="105" y="104">6</text>
+    <text x="105" y="90">5</text>
+  </g>
+
+  <g fill="none" stroke="#888" stroke-width="0.25" stroke-dasharray="1.5 1.2">
+    <rect x="20" y="63.5" width="170" height="170"/>
+  </g>
+
+  <g fill="none" stroke="#777" stroke-width="0.25">
+    <path d="M17 63.5h2 M20 60.5v2 M191 63.5h2 M190 60.5v2
+             M17 233.5h2 M20 234.5v2 M191 233.5h2 M190 234.5v2"/>
+  </g>
+
+  <g fill="#444" font-family="Arial, 'Yu Gothic', sans-serif" font-size="3.2">
+    <text x="105" y="252" text-anchor="middle">切り取り線に沿って 17 cm × 17 cm にカット</text>
+    <text x="105" y="258" text-anchor="middle">的の外周から四辺まで各 2 cm ／ 的の直径 13 cm</text>
+    <text x="105" y="264" text-anchor="middle">印刷設定：A4・実際のサイズ（100%）・用紙に合わせる OFF</text>
+    <text x="105" y="270" text-anchor="middle">定規で確認：点線の四角が 17 cm × 17 cm</text>
+  </g>
+
+  <g fill="none" stroke="#555" stroke-width="0.3">
+    <path d="M155 277h25 M155 275.5v3 M180 275.5v3"/>
+  </g>
+  <text x="167.5" y="283" fill="#555" font-family="Arial, 'Yu Gothic', sans-serif" font-size="3" text-anchor="middle">25 mm 確認線</text>
+</svg>

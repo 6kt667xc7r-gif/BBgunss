@@ -1,5 +1,5 @@
-const CACHE_NAME = "target-score-v12";
-const APP_FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
+const CACHE_NAME = "target-score-v13";
+const APP_FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./target-a4.pdf"];
 
 self.addEventListener("install", event => {
   event.waitUntil(
@@ -21,7 +21,10 @@ self.addEventListener("fetch", event => {
   const request = event.request;
   if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
 
-  if (request.mode === "navigate") {
+  const url = new URL(request.url);
+  const appPath = new URL("./", self.registration.scope).pathname;
+  const isAppPage = url.pathname === appPath || url.pathname === `${appPath}index.html`;
+  if (request.mode === "navigate" && isAppPage) {
     event.respondWith(
       fetch(request)
         .then(response => {
