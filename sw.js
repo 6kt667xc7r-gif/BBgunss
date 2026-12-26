@@ -1,5 +1,5 @@
-const CACHE_NAME = "target-score-v13";
-const APP_FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./target-a4.pdf"];
+const CACHE_NAME = "target-score-v14";
+const APP_FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./target-a4.pdf", "./target-a4-print.html", "./target-a4.svg"];
 
 self.addEventListener("install", event => {
   event.waitUntil(

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#172019">
+  <title>A4ターゲットを印刷</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #172019; color: #f3f5ef; font-family: system-ui, sans-serif; }
+    .toolbar { position: sticky; top: 0; z-index: 1; padding: 14px 16px; background: #172019; box-shadow: 0 2px 10px #0005; }
+    h1 { margin: 0 0 6px; font-size: 1.1rem; }
+    .instructions { margin: 0 0 12px; color: #c7d1c3; font-size: .85rem; line-height: 1.55; }
+    .actions { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; }
+    button, .pdf-link { min-height: 44px; border: 0; border-radius: 10px; padding: 10px 15px; font: inherit; font-size: .9rem; font-weight: 650; }
+    button { background: #a7e278; color: #152012; }
+    .pdf-link { display: inline-flex; align-items: center; background: #2a382d; color: #f3f5ef; text-decoration: none; }
+    .paper { width: min(100%, 560px); margin: 14px auto 24px; background: white; box-shadow: 0 3px 18px #0007; }
+    .paper img { display: block; width: 100%; height: auto; }
+    @page { size: A4 portrait; margin: 0; }
+    @media print {
+      html, body { width: 210mm; height: 297mm; margin: 0; padding: 0; background: white; }
+      .toolbar { display: none !important; }
+      .paper { width: 210mm; height: 297mm; max-width: none; margin: 0; box-shadow: none; break-after: avoid; }
+      .paper img { width: 210mm; height: 297mm; }
+    }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <h1>A4ターゲットを印刷</h1>
+    <p class="instructions">プリンターでA4を選択してください。拡大・縮小を選べる場合は100%にします。印刷後、25 mm確認線を測り、点線に沿って17 cm四方にカットしてください。</p>
+    <div class="actions">
+      <button id="printButton" type="button">印刷画面を開く</button>
+      <a class="pdf-link" href="./target-a4.pdf">PDF版を開く</a>
+    </div>
+  </header>
+  <main class="paper">
+    <img src="./target-a4.svg" alt="17cm四方に切り取るA4エアソフトターゲット">
+  </main>
+  <script>
+    document.getElementById("printButton").addEventListener("click", () => window.print());
+  </script>
+</body>
+</html>
